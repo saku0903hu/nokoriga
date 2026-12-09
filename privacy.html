@@ -21,7 +21,7 @@
 <ul>
 <li>番付（レート）と設定は、お使いのiPhoneの中にだけ保存されます。アプリを削除すると消えます。機種変更しても引き継がれません。</li>
 <li>「稽古」（AIとの対局）と「差し向かい」（一台でのふたり対局）は、通信を使いません。</li>
-<li>「対局」（オンライン対局）を使ったときだけ、対局に必要な次の情報を、中継サーバを通して相手の端末に送ります：選んだ香主（キャラクター）、番付の数字、指し手、合言葉、対局ごとに作る無作為の識別子。名前や文章を送る機能はありません。</li>
+<li>「対局」（オンライン対局）を使ったときだけ、対局に必要な次の情報を、中継サーバを通して相手の端末に送ります：選んだ香主（キャラクター）、番付の数字、指し手、合言葉、無作為に作られた識別子（対局ごとの番号と、この端末で最初に一度だけ作る署名用の鍵。なりすましを防ぐためのもので、名前やメールなどとは結びつきません）。名前や文章を送る機能はありません。</li>
 <li>中継サーバには EMQ Technologies の「EMQX Cloud」（シンガポールのサーバ）を使っています。中継サーバは指し手を届けるためだけに使い、開発者がその中身を集めたり分析したりすることはありません。対局を終えて席を立つと、その対局の情報をサーバから消します（途中でアプリを閉じた場合などは、名前を含まない上の情報がサーバに残ることがあります）。届けるために、中継サーバは接続元のIPアドレスなどを扱います。これは <a href="https://www.emqx.com/en/policy/privacy-policy">EMQX のプライバシーポリシー</a> に従います。</li>
 <li>オンライン対局の相手に見えるのは、あなたの香主と番付の数字だけです。</li>
 </ul>
@@ -37,7 +37,7 @@
 <ul>
 <li>Your rating and settings are stored only on your iPhone. They are deleted when you delete the app and are not carried over to a new phone.</li>
 <li>Practice against the AI and two-player games on one device do not use the network.</li>
-<li>Only when you play online does the app send what the game needs to your opponent's device through a relay server: the character you chose, your rating number, your moves, the match code, and random identifiers made for each match. There is no way to send names or messages.</li>
+<li>Only when you play online does the app send what the game needs to your opponent's device through a relay server: the character you chose, your rating number, your moves, the match code, and random identifiers (a number for each match, and a signing key made once on this device to prevent impersonation; neither is tied to your name or email). There is no way to send names or messages.</li>
 <li>The relay server is EMQX Cloud, run by EMQ Technologies, on servers in Singapore. It is used only to deliver moves; the developer does not collect or analyse its contents. When you leave a match, the app removes its data from the server (if the app is closed mid-match, the data above, which contains no names, may stay on the server). To deliver messages, the relay handles connection data such as your IP address under <a href="https://www.emqx.com/en/policy/privacy-policy">EMQX's privacy policy</a>.</li>
 <li>Online opponents see only your character and your rating number.</li>
 </ul>
